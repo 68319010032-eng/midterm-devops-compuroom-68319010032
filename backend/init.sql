@@ -20,3 +20,6 @@ VALUES
     ('PC-001', 'Dell OptiPlex 3080', 'Intel Core i5-10500', 8, 'ห้อง 401', 'ใช้งาน'),
     ('PC-002', 'HP ProDesk 400 G6', 'Intel Core i3-9100', 4, 'ห้อง 401', 'ส่งซ่อม')
 ON CONFLICT (asset_code) DO NOTHING;
+
+-- ????? index ????????????????????????????
+CREATE INDEX IF NOT EXISTS idx_computers_room ON computers(room);
