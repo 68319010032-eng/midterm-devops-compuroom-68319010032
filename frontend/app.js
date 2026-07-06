@@ -1,4 +1,4 @@
-// app.js
+// app.js// อัปเดตล่าสุด: เพิ่มการจัดการ error message ให้ผู้ใช้เห็นชัดเจนขึ้น
 // เรียกใช้ REST API ของ backend (compuroom-api) เพื่อทำ CRUD
 // หมายเหตุ: backend รันอยู่คนละ container กับ frontend แต่ browser เข้าถึงผ่าน
 // พอร์ตที่ map ไว้บนเครื่อง host (ดู docker-compose.yml -> backend ports "3000:3000")
