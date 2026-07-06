@@ -12,19 +12,19 @@ function validateComputer(data) {
   }
 
   if (!data.asset_code || String(data.asset_code).trim() === '') {
-    errors.push('asset_code ห้ามว่าง');
+    errors.push('asset_code ห้ามว่าง (กรุณาระบุรหัสครุภัณฑ์)');
   }
   if (!data.brand_model || String(data.brand_model).trim() === '') {
-    errors.push('brand_model ห้ามว่าง');
+    errors.push('brand_model ห้ามว่าง (กรุณาระบุยี่ห้อและรุ่น)');
   }
   if (!data.cpu || String(data.cpu).trim() === '') {
-    errors.push('cpu ห้ามว่าง');
+    errors.push('cpu ห้ามว่าง (กรุณาระบุสเปก CPU)');
   }
   if (data.ram_gb === undefined || data.ram_gb === null || Number.isNaN(Number(data.ram_gb))) {
-    errors.push('ram_gb ต้องเป็นตัวเลข');
+    errors.push('ram_gb ต้องเป็นตัวเลข (กรุณาระบุ RAM เป็นตัวเลข)');
   }
   if (!data.room || String(data.room).trim() === '') {
-    errors.push('room ห้ามว่าง');
+    errors.push('room ห้ามว่าง (กรุณาระบุห้องที่ติดตั้ง)');
   }
   if (data.status && !ALLOWED_STATUS.includes(data.status)) {
     errors.push(`status ต้องเป็นหนึ่งใน: ${ALLOWED_STATUS.join(', ')}`);
